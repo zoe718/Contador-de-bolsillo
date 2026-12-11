@@ -34,6 +34,8 @@ const MUESTRA: Extraccion = {
 };
 const VEREDICTO_MUESTRA = evaluar(MUESTRA, new Date("2026-12-10T18:00:00Z"));
 
+const BOT = process.env.NEXT_PUBLIC_TELEGRAM_BOT;
+
 const PASOS_LECTURA = ["Leyendo tu ticket", "Buscando total y forma de pago", "Aplicando las reglas del SAT"];
 
 function ConTicket({ vista, leyendo, children }: { vista: string; leyendo?: boolean; children: ReactNode }) {
@@ -165,6 +167,21 @@ export function Analizador() {
             </button>
           ))}
         </div>
+
+        {BOT && (
+          <p className="mt-6 text-sm text-gris">
+            ¿Prefieres chat? Mándale la foto a{" "}
+            <a
+              href={`https://t.me/${BOT}`}
+              target="_blank"
+              rel="noreferrer"
+              className="font-medium text-tinta underline underline-offset-4"
+            >
+              @{BOT} en Telegram
+            </a>
+            .
+          </p>
+        )}
       </div>
 
       <div ref={panel} className="scroll-mt-6" aria-live="polite">
