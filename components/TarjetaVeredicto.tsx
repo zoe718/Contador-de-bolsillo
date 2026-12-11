@@ -1,3 +1,4 @@
+import { ivaDestacado, pesos } from "@/lib/formato";
 import {
   ETIQUETA_CATEGORIA,
   ETIQUETA_FORMA_PAGO,
@@ -8,7 +9,6 @@ import {
   type Veredicto,
 } from "@/lib/reglas";
 
-const pesos = new Intl.NumberFormat("es-MX", { style: "currency", currency: "MXN" });
 const fechaCorta = new Intl.DateTimeFormat("es-MX", {
   day: "numeric",
   month: "short",
@@ -80,15 +80,7 @@ export function TarjetaVeredicto({
   const dudoso = (c: Campo) => e.campos_dudosos.includes(c);
   const dinero = (n: number | null) => (n === null ? null : pesos.format(n));
 
-  let iva: { texto: string; monto: number } | null = null;
-  if (e.iva !== null && e.iva > 0 && v.estado !== "no_es_ticket") {
-    iva =
-      v.estado === "no_deducible"
-        ? { texto: "IVA que no podrás acreditar", monto: e.iva }
-        : v.estado === "deducible" || v.estado === "parcial"
-          ? { texto: "IVA que puedes acreditar", monto: v.iva_acreditable ?? 0 }
-          : { texto: "IVA en juego", monto: v.iva_acreditable ?? 0 };
-  }
+  const iva = ivaDestacado(e, v);
 
   return (
     <article className="ticket aparecer bg-hoja px-5 pt-5 shadow-[0_24px_48px_-24px_rgba(23,20,15,0.45)] sm:px-6 sm:pt-6">
