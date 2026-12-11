@@ -1,4 +1,5 @@
 import { Analizador } from "@/components/Analizador";
+import { EnVivo } from "@/components/EnVivo";
 
 const PASOS = [
   {
@@ -37,6 +38,8 @@ export default function Inicio() {
 
       <main className="pt-4 sm:pt-8">
         <Analizador />
+
+        <EnVivo />
 
         <section className="mt-16 grid gap-8 border-t border-linea pt-10 sm:grid-cols-3 sm:gap-10">
           {PASOS.map((paso, i) => (
