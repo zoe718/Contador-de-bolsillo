@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="600" viewBox="0 0 380 600">
+  <rect width="380" height="600" fill="#fdfdfb"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1a1a1a">
+    <rect x="20" y="20" width="340" height="34" fill="#1a1a1a"/>
+    <text x="32" y="43" font-size="16" font-weight="700" fill="#ffffff">FACTURA</text>
+    <text x="348" y="43" text-anchor="end" fill="#ffffff">CFDI 4.0 · Ingreso</text>
+    <text x="20" y="78" font-size="13" font-weight="700">PAPELERÍA Y CÓMPUTO DEL CENTRO SA DE CV</text>
+    <text x="20" y="96">RFC emisor: PCC0705148H2</text>
+    <text x="20" y="112">Régimen fiscal: 601 General de Ley Personas Morales</text>
+    <text x="20" y="128">Lugar de expedición: 06000</text>
+    <text x="20" y="150" font-weight="700">Folio fiscal (UUID)</text>
+    <text x="20" y="166" font-family="'Courier New', monospace">6F9619FF-8B86-4011-B42D-00C04FC964FF</text>
+    <text x="20" y="184">Serie A · Folio 2291</text><text x="360" y="184" text-anchor="end">Fecha: 2026-12-07 11:24</text>
+    <line x1="20" y1="196" x2="360" y2="196" stroke="#bdbdbd"/>
+    <text x="20" y="216" font-weight="700">Receptor</text>
+    <text x="20" y="232">MARÍA LÓPEZ HERNÁNDEZ</text>
+    <text x="20" y="248">RFC receptor: LOHM900214QX5</text>
+    <text x="20" y="264">Uso CFDI: G03 Gastos en general</text>
+    <rect x="20" y="280" width="340" height="22" fill="#ececec"/>
+    <text x="26" y="295" font-weight="700">Cant.</text><text x="70" y="295" font-weight="700">Descripción</text><text x="354" y="295" text-anchor="end" font-weight="700">Importe</text>
+    <text x="26" y="320">5</text><text x="70" y="320">Papel bond carta 500 hojas</text><text x="354" y="320" text-anchor="end">$475.00</text>
+    <text x="26" y="340">1</text><text x="70" y="340">Tóner láser negro</text><text x="354" y="340" text-anchor="end">$890.00</text>
+    <line x1="20" y1="354" x2="360" y2="354" stroke="#bdbdbd"/>
+    <text x="230" y="376">Subtotal</text><text x="354" y="376" text-anchor="end">$1,365.00</text>
+    <text x="230" y="394">IVA 16%</text><text x="354" y="394" text-anchor="end">$218.40</text>
+    <text x="230" y="418" font-size="15" font-weight="700">Total</text><text x="354" y="418" text-anchor="end" font-size="15" font-weight="700">$1,583.40</text>
+    <line x1="20" y1="432" x2="360" y2="432" stroke="#bdbdbd"/>
+    <text x="20" y="452">Forma de pago: 04 Tarjeta de crédito</text>
+    <text x="20" y="468">Método de pago: PUE Pago en una sola exhibición</text>
+    <text x="20" y="490" font-weight="700" font-size="10">Sello digital del CFDI</text>
+    <text x="20" y="504" font-family="'Courier New', monospace" font-size="9">kJ8sdQ2mZp0aV7LrX1cYt5uNwE3hB9gF6oK4iD2sA8zR0yT7mP1==</text>
+    <text x="20" y="522" font-weight="700" font-size="10">Sello digital del SAT</text>
+    <text x="20" y="536" font-family="'Courier New', monospace" font-size="9">Qw3eR5tY7uI9oP1aS2dF4gH6jK8lZ0xC2vB4nM6qW8eR0tY2uI4==</text>
+    <text x="190" y="560" text-anchor="middle" font-size="10">Este documento es una representación impresa de un CFDI</text>
+    <text x="190" y="582" text-anchor="middle" font-size="10" fill="#8a8a8a">Factura de ejemplo con datos ficticios</text>
+  </g>
+</svg>

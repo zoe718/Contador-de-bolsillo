@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="600" viewBox="0 0 380 600">
+  <rect width="380" height="600" fill="#fdfdfb"/>
+  <g font-family="'Courier New', Courier, monospace" font-size="14" fill="#1a1a1a">
+    <text x="190" y="42" text-anchor="middle" font-size="18" font-weight="700">FONDA LA TERRAZA</text>
+    <text x="190" y="64" text-anchor="middle">OPERADORA LA TERRAZA SA DE CV</text>
+    <text x="190" y="84" text-anchor="middle">RFC: OTE150620KJ3</text>
+    <text x="190" y="104" text-anchor="middle">Orizaba 45, Roma Norte, CDMX</text>
+    <line x1="20" y1="120" x2="360" y2="120" stroke="#1a1a1a" stroke-dasharray="4 4"/>
+    <text x="20" y="146">Ticket 18834</text><text x="360" y="146" text-anchor="end">Mesa 12</text>
+    <text x="20" y="168">Fecha: 09/12/2026</text><text x="360" y="168" text-anchor="end">15:10</text>
+    <text x="20" y="190">Mesero: Luis</text><text x="360" y="190" text-anchor="end">2 personas</text>
+    <line x1="20" y1="206" x2="360" y2="206" stroke="#1a1a1a" stroke-dasharray="4 4"/>
+    <text x="20" y="232">2 Enchiladas suizas</text><text x="360" y="232" text-anchor="end">$290.00</text>
+    <text x="20" y="254">1 Sopa de tortilla</text><text x="360" y="254" text-anchor="end">$95.00</text>
+    <text x="20" y="276">2 Agua de jamaica</text><text x="360" y="276" text-anchor="end">$90.00</text>
+    <text x="20" y="298">1 Café americano</text><text x="360" y="298" text-anchor="end">$45.00</text>
+    <line x1="20" y1="314" x2="360" y2="314" stroke="#1a1a1a" stroke-dasharray="4 4"/>
+    <text x="20" y="340">SUBTOTAL</text><text x="360" y="340" text-anchor="end">$448.28</text>
+    <text x="20" y="362">IVA 16%</text><text x="360" y="362" text-anchor="end">$71.72</text>
+    <text x="20" y="392" font-size="19" font-weight="700">TOTAL</text><text x="360" y="392" text-anchor="end" font-size="19" font-weight="700">$520.00</text>
+    <line x1="20" y1="410" x2="360" y2="410" stroke="#1a1a1a" stroke-dasharray="4 4"/>
+    <text x="20" y="436" font-weight="700">PAGO: TARJETA DE CRÉDITO</text>
+    <text x="20" y="458">Tarjeta ****4821</text><text x="360" y="458" text-anchor="end">Aut. 093422</text>
+    <text x="20" y="480">Propina no incluida</text>
+    <line x1="20" y1="496" x2="360" y2="496" stroke="#1a1a1a" stroke-dasharray="4 4"/>
+    <text x="190" y="520" text-anchor="middle" font-size="12">¿Requiere factura? Solicítela en caja</text>
+    <text x="190" y="548" text-anchor="middle" font-size="13">¡BUEN PROVECHO!</text>
+    <text x="190" y="582" text-anchor="middle" font-size="10" fill="#8a8a8a">Ticket de ejemplo con datos ficticios</text>
+  </g>
+</svg>

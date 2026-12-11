@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="600" viewBox="0 0 380 600">
+  <rect width="380" height="600" fill="#fdfdfb"/>
+  <g font-family="'Courier New', Courier, monospace" font-size="14" fill="#1a1a1a">
+    <text x="190" y="42" text-anchor="middle" font-size="18" font-weight="700">GASOLINERA EL TRÉBOL</text>
+    <text x="190" y="64" text-anchor="middle">SERVICIO EL TRÉBOL SA DE CV</text>
+    <text x="190" y="84" text-anchor="middle">RFC: SET980312AB1</text>
+    <text x="190" y="104" text-anchor="middle">Av. Insurgentes Sur 1234, CDMX</text>
+    <text x="190" y="124" text-anchor="middle">Estación E12345</text>
+    <line x1="20" y1="140" x2="360" y2="140" stroke="#1a1a1a" stroke-dasharray="4 4"/>
+    <text x="20" y="166">TICKET DE VENTA</text><text x="360" y="166" text-anchor="end">Folio 004821</text>
+    <text x="20" y="188">Fecha: 08/12/2026</text><text x="360" y="188" text-anchor="end">14:32</text>
+    <text x="20" y="210">Bomba 3</text><text x="360" y="210" text-anchor="end">Despachador 07</text>
+    <line x1="20" y1="226" x2="360" y2="226" stroke="#1a1a1a" stroke-dasharray="4 4"/>
+    <text x="20" y="252">MAGNA 87 OCT</text>
+    <text x="20" y="274">35.420 L x $23.99</text><text x="360" y="274" text-anchor="end">$849.73</text>
+    <line x1="20" y1="290" x2="360" y2="290" stroke="#1a1a1a" stroke-dasharray="4 4"/>
+    <text x="20" y="316">SUBTOTAL</text><text x="360" y="316" text-anchor="end">$732.53</text>
+    <text x="20" y="338">IVA 16%</text><text x="360" y="338" text-anchor="end">$117.20</text>
+    <text x="20" y="368" font-size="19" font-weight="700">TOTAL</text><text x="360" y="368" text-anchor="end" font-size="19" font-weight="700">$849.73</text>
+    <line x1="20" y1="386" x2="360" y2="386" stroke="#1a1a1a" stroke-dasharray="4 4"/>
+    <text x="20" y="412" font-weight="700">FORMA DE PAGO: EFECTIVO</text>
+    <text x="20" y="434">Recibido</text><text x="360" y="434" text-anchor="end">$900.00</text>
+    <text x="20" y="456">Cambio</text><text x="360" y="456" text-anchor="end">$50.27</text>
+    <line x1="20" y1="472" x2="360" y2="472" stroke="#1a1a1a" stroke-dasharray="4 4"/>
+    <text x="190" y="498" text-anchor="middle" font-size="12">Este ticket no es un comprobante fiscal</text>
+    <text x="190" y="518" text-anchor="middle" font-size="12">Facture en facturacion.eltrebol.mx</text>
+    <text x="190" y="548" text-anchor="middle" font-size="13">¡GRACIAS POR SU PREFERENCIA!</text>
+    <text x="190" y="582" text-anchor="middle" font-size="10" fill="#8a8a8a">Ticket de ejemplo con datos ficticios</text>
+  </g>
+</svg>
