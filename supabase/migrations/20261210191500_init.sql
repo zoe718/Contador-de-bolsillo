@@ -36,9 +36,16 @@ create table if not exists public.actividad (
 );
 create index if not exists actividad_created_idx on public.actividad (created_at desc);
 alter table public.actividad enable row level security;
-drop policy if exists actividad_lectura_publica on public.actividad;
-create policy actividad_lectura_publica on public.actividad
-  for select to anon, authenticated using (true);
+do $$
+begin
+  if not exists (
+    select 1 from pg_policies
+    where schemaname = 'public' and tablename = 'actividad' and policyname = 'actividad_lectura_publica'
+  ) then
+    create policy actividad_lectura_publica on public.actividad
+      for select to anon, authenticated using (true);
+  end if;
+end $$;
 
 grant select on public.actividad to anon, authenticated;
 grant all on public.tickets, public.actividad to service_role;

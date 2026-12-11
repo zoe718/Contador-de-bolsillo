@@ -3,7 +3,7 @@
 
 import { CAMPOS, CATEGORIAS, FORMAS_PAGO, TIPOS } from "./reglas.ts";
 
-const MODELO = process.env.ANTHROPIC_MODEL || "claude-haiku-4-5";
+const MODELO = process.env.ANTHROPIC_MODEL || "claude-haiku-5-5";
 
 const INSTRUCCIONES = `Eres un lector de tickets y facturas de México. Tu único trabajo es transcribir lo que se ve en la imagen con la herramienta registrar_comprobante.
 
@@ -80,7 +80,10 @@ export async function leerComprobante(base64: string, mediaType: string): Promis
     }),
     signal: AbortSignal.timeout(45_000),
   });
-  if (!res.ok) throw new Error(`El lector respondió ${res.status}`);
+  if (!res.ok) {
+    console.error("anthropic", res.status, (await res.text()).slice(0, 300));
+    throw new Error(`El lector respondió ${res.status}`);
+  }
 
   const cuerpo = (await res.json()) as { content?: { type: string; input?: unknown }[] };
   const uso = cuerpo.content?.find((b) => b.type === "tool_use");
